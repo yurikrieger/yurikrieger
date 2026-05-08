@@ -3,7 +3,7 @@
 **`| Analista de dados | Cientista de Dados | Especialista em Automação |`**
 
 Olá, eu sou o Yuri Krieger! 👋
-Sou um profissional de tecnologia baseado em Brasília, focado em transformar dados em inteligência e automatizar processos complexos. Atualmente, divido meu tempo entre a análise de dados regulatórios e o apoio a projetos sociais educacionais.
+Sou um profissional de tecnologia, natural de Brasília, focado em transformar dados em inteligência e automatizar processos complexos. Atualmente, divido meu tempo entre a análise de dados regulatórios e o apoio a projetos sociais educacionais.
 
 ### 🚀 Sobre Mim
 📍 **Localização:** Brasília, DF.
